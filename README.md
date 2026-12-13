@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/assets/banner.svg" alt="cv-analyser" width="100%" />
+</p>
+
 # CV Analyser
 
 **Compare PDF resumes against a rubric you control.** CV Analyser is a Windows desktop app for finding criterion matches, inspecting the supporting text, and comparing candidates side by side.
